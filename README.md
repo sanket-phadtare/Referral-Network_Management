@@ -25,3 +25,6 @@ Planned enhancements and extensions for this contract include:
 - ✅ Integration with decentralized marketplaces and dApps.  
 
 ## 📍 Contract Address  0xabac02058c9f58344eacd81a1c7e6fcc42eff64ae3052a75a0a96b680a313639
+
+![Referral Network Diagram](nrm.png)
+
