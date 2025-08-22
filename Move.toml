@@ -1,0 +1,17 @@
+[package]
+name = "Referral-Network_Management"
+version = "1.0.0"
+authors = []
+
+[addresses]
+
+net2dev_addr = "0xa955ff18be216fddd6f2164f1ca1bb206379139f59c4f7870a43920652c368a4"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]

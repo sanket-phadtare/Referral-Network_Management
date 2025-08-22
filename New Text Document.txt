@@ -1,0 +1,16 @@
+{
+  "Result": {
+    "transaction_hash": "0xabac02058c9f58344eacd81a1c7e6fcc42eff64ae3052a75a0a96b680a313639",
+    "gas_used": 2222,
+    "gas_unit_price": 100,
+    "sender": "a955ff18be216fddd6f2164f1ca1bb206379139f59c4f7870a43920652c368a4",
+    "sequence_number": 0,
+    "replay_protector": {
+      "SequenceNumber": 0
+    },
+    "success": true,
+    "timestamp_us": 1755837722080258,
+    "version": 5550847,
+    "vm_status": "Executed successfully"
+  }
+}
